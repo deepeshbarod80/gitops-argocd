@@ -19,6 +19,13 @@ spec:
         - name: http
           containerPort: 80
           protocol: TCP
+        resources:
+          requests:
+            cpu: 50m
+            memory: 64Mi
+          limits:
+            cpu: 250m
+            memory: 256Mi
       - name: apache-exporter
         image: quay.io/lusitaniae/apache-exporter:v0.13.4
         args:
